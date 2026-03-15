@@ -1,0 +1,391 @@
+I0315 16:24:58 [run:154] Config: conf/c01_ag_cmp/cmp.prototxt
+I0315 16:24:58 [run:155] Overrides: ['Iagent_one=agents/base_strategy_model', 'Iagent_six=agents/base_strategy_model', 'power_one=TURKEY']
+I0315 16:24:58 [run:163] Exp dir: /home/ubuntu/diplomacy_experiments/results/diplomacy/adhoc/2026-03-15T162458.081006/c01_ag_cmp/cmp/Iag@agents_base_strategy_model@Iag@agents_base_strategy_model@pow@TURKEY_c473c059
+I0315 16:24:58 [run:164] Job status [before run]: Status.NOT_STARTED
+I0315 16:24:58 [util:575] Changing cwd to /home/ubuntu/diplomacy_experiments/results/diplomacy/adhoc/2026-03-15T162458.081006/c01_ag_cmp/cmp/Iag@agents_base_strategy_model@Iag@agents_base_strategy_model@pow@TURKEY_c473c059
+I0315 16:24:58 [run:138] Machine IP Address: 127.0.0.1
+I0315 16:24:58 [run:146] Cwd: /home/ubuntu/diplomacy_experiments/results/diplomacy/adhoc/2026-03-15T162458.081006/c01_ag_cmp/cmp/Iag@agents_base_strategy_model@Iag@agents_base_strategy_model@pow@TURKEY_c473c059
+I0315 16:24:58 [run:147] Task: compare_agents
+I0315 16:24:58 [run:148] Cfg:
+agent_one {
+  base_strategy_model {
+    model_path: "models/blueprint.pt"
+    temperature: 0.10000000149011612
+  }
+}
+agent_six {
+  base_strategy_model {
+    model_path: "models/blueprint.pt"
+    temperature: 0.10000000149011612
+  }
+}
+power_one: TURKEY
+out: "output.json"
+seed: 0
+draw_on_stalemate_years: 5
+
+I0315 16:24:58 [util:234] Git revision: e85afeddb34f5b7c1ea0827203b425a0f7e68ead
+I0315 16:24:58 [util:256] No diff in the working copy
+I0315 16:24:58 [run:151] Is on slurm: False
+I0315 16:24:58 [run:152] Job env: JobEnvironment(job_id=1, hostname=cursor, local_rank=0(1), node=0(1), global_rank=0(1))
+I0315 16:24:58 [run:155] Is master: True
+I0315 16:24:58 [run:39] Set seed to 0
+W0315 16:24:58 [base_strategy_model_agent:26] Using cpu because cuda not available
+W0315 16:24:58 [base_strategy_model_wrapper:54] Using cpu because cuda not available
+I0315 16:24:58 [load_model:155] Loading base_strategy_model from models/blueprint.pt
+W0315 16:24:58 [base_strategy_model_agent:26] Using cpu because cuda not available
+W0315 16:24:58 [base_strategy_model_wrapper:54] Using cpu because cuda not available
+I0315 16:24:58 [env:618] Using TimeBasedMessageRunner with a max time of 8640000cs
+I0315 16:24:58 [annotator:112] Initialized MetaAnnotator at phase=S1901M game_obj=<fairdiplomacy.pydipcc.Game object at 0x7f04121a5f70>
+I0315 16:24:58 [env:310] Starting order prediction for turn SPRING 1901 MOVEMENT
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:58 [env:334] Finished order prediction for turn SPRING 1901 MOVEMENT
+I0315 16:24:58 [env:340] Set orders S1901M TURKEY ('F ANK - BLA', 'A SMY - CON', 'A CON - BUL')
+I0315 16:24:58 [env:340] Set orders S1901M AUSTRIA ('A VIE - GAL', 'F TRI - ALB', 'A BUD - SER')
+I0315 16:24:58 [env:340] Set orders S1901M ENGLAND ('F EDI - NWG', 'F LON - NTH', 'A LVP - EDI')
+I0315 16:24:58 [env:340] Set orders S1901M FRANCE ('F BRE - MAO', 'A PAR - BUR', 'A MAR S A PAR - BUR')
+I0315 16:24:58 [env:340] Set orders S1901M GERMANY ('F KIE - DEN', 'A MUN - RUH', 'A BER - KIE')
+I0315 16:24:58 [env:340] Set orders S1901M ITALY ('F NAP - ION', 'A ROM - APU', 'A VEN S F TRI')
+I0315 16:24:58 [env:340] Set orders S1901M RUSSIA ('F STP/SC - BOT', 'A MOS - UKR', 'A WAR - GAL', 'F SEV - BLA')
+I0315 16:24:58 [annotator:128] Calling after_new_phase for phase=F1901M (was S1901M)
+I0315 16:24:58 [annotator:164] Calling commit for phase=F1901M
+I0315 16:24:58 [env:310] Starting order prediction for turn FALL 1901 MOVEMENT
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:58 [env:334] Finished order prediction for turn FALL 1901 MOVEMENT
+I0315 16:24:58 [env:340] Set orders F1901M TURKEY ('F ANK - BLA', 'A BUL - RUM', 'A CON - BUL')
+I0315 16:24:58 [env:340] Set orders F1901M AUSTRIA ('A VIE - TRI', 'F ALB - GRE', 'A SER S F ALB - GRE')
+I0315 16:24:58 [env:340] Set orders F1901M ENGLAND ('A EDI - NWY VIA', 'F NTH - SKA', 'F NWG C A EDI - NWY')
+I0315 16:24:58 [env:340] Set orders F1901M FRANCE ('F MAO - POR', 'A BUR - BEL', 'A MAR - SPA')
+I0315 16:24:58 [env:340] Set orders F1901M GERMANY ('F DEN - SWE', 'A RUH - MUN', 'A KIE - HOL')
+I0315 16:24:58 [env:340] Set orders F1901M ITALY ('F ION C A APU - TUN', 'A VEN H', 'A APU - TUN VIA')
+I0315 16:24:58 [env:340] Set orders F1901M RUSSIA ('F BOT - SWE', 'A WAR - GAL', 'F SEV S A UKR - RUM', 'A UKR - RUM')
+I0315 16:24:58 [annotator:128] Calling after_new_phase for phase=W1901A (was F1901M)
+I0315 16:24:58 [annotator:164] Calling commit for phase=W1901A
+I0315 16:24:58 [env:310] Starting order prediction for turn WINTER 1901 ADJUSTMENTS
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:58 [env:334] Finished order prediction for turn WINTER 1901 ADJUSTMENTS
+I0315 16:24:58 [env:340] Set orders W1901A TURKEY ('F SMY B',)
+I0315 16:24:58 [env:340] Set orders W1901A AUSTRIA ('A VIE B', 'A BUD B')
+I0315 16:24:58 [env:340] Set orders W1901A ENGLAND ('F LON B',)
+I0315 16:24:58 [env:340] Set orders W1901A FRANCE ('F BRE B', 'A PAR B', 'A MAR B')
+I0315 16:24:58 [env:340] Set orders W1901A GERMANY ('A KIE B', 'F BER B')
+I0315 16:24:58 [env:340] Set orders W1901A ITALY ('F NAP B',)
+I0315 16:24:58 [env:340] Set orders W1901A RUSSIA ('A STP B',)
+I0315 16:24:58 [annotator:128] Calling after_new_phase for phase=S1902M (was W1901A)
+I0315 16:24:58 [annotator:164] Calling commit for phase=S1902M
+I0315 16:24:58 [env:310] Starting order prediction for turn SPRING 1902 MOVEMENT
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:58 [env:334] Finished order prediction for turn SPRING 1902 MOVEMENT
+I0315 16:24:58 [env:340] Set orders S1902M TURKEY ('F BLA S A BUL', 'F SMY - EAS', 'A BUL H', 'A CON S A BUL')
+I0315 16:24:58 [env:340] Set orders S1902M AUSTRIA ('A VIE - GAL', 'A TRI S A BUD', 'F GRE - AEG', 'A BUD S A VIE - GAL', 'A SER - RUM')
+I0315 16:24:58 [env:340] Set orders S1902M ENGLAND ('F LON - ENG', 'F NWG - NWY', 'A NWY - SWE', 'F SKA S A NWY - SWE')
+I0315 16:24:58 [env:340] Set orders S1902M FRANCE ('A BEL S A MAR - BUR', 'F BRE - ENG', 'A PAR - PIC', 'F POR - MAO', 'A SPA - GAS', 'A MAR - BUR')
+I0315 16:24:58 [env:340] Set orders S1902M GERMANY ('F DEN - NTH', 'A HOL S A KIE - RUH', 'A KIE - RUH', 'A MUN - BUR', 'F BER - BAL')
+I0315 16:24:58 [env:340] Set orders S1902M ITALY ('A TUN H', 'F ION - EAS', 'F NAP - ION', 'A VEN S A TRI')
+I0315 16:24:58 [env:340] Set orders S1902M RUSSIA ('A STP - NWY', 'F BOT - SWE', 'F SEV S A RUM', 'A GAL - BUD', 'A RUM S A GAL - BUD')
+I0315 16:24:58 [annotator:128] Calling after_new_phase for phase=S1902R (was S1902M)
+I0315 16:24:58 [annotator:164] Calling commit for phase=S1902R
+I0315 16:24:58 [env:310] Starting order prediction for turn SPRING 1902 RETREATS
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:58 [env:334] Finished order prediction for turn SPRING 1902 RETREATS
+I0315 16:24:58 [env:340] Set orders S1902R RUSSIA ('A GAL R WAR',)
+I0315 16:24:58 [annotator:128] Calling after_new_phase for phase=F1902M (was S1902R)
+I0315 16:24:58 [annotator:164] Calling commit for phase=F1902M
+I0315 16:24:58 [env:310] Starting order prediction for turn FALL 1902 MOVEMENT
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:58 [env:334] Finished order prediction for turn FALL 1902 MOVEMENT
+I0315 16:24:58 [env:340] Set orders F1902M TURKEY ('F BLA - CON', 'F SMY - EAS', 'A BUL - SER', 'A CON - BUL')
+I0315 16:24:58 [env:340] Set orders F1902M AUSTRIA ('A GAL - RUM', 'A TRI - SER', 'F AEG S F ION - EAS', 'A BUD S A GAL - RUM', 'A SER - GRE')
+I0315 16:24:58 [env:340] Set orders F1902M ENGLAND ('F LON - ENG', 'F NWG - NWY', 'F SKA - DEN', 'A SWE S F SKA - DEN')
+I0315 16:24:58 [env:340] Set orders F1902M FRANCE ('A BEL S A BUR - RUH', 'F BRE - ENG', 'F MAO S F BRE - ENG', 'A PIC S A BEL', 'A BUR - RUH', 'A GAS - BUR')
+I0315 16:24:58 [env:340] Set orders F1902M GERMANY ('F NTH - DEN', 'A HOL - BEL', 'A RUH S A HOL - BEL', 'F BAL - SWE', 'A MUN S A RUH')
+I0315 16:24:58 [env:340] Set orders F1902M ITALY ('A TUN H', 'F ION - EAS', 'F NAP - ION', 'A VEN S A TRI')
+I0315 16:24:58 [env:340] Set orders F1902M RUSSIA ('A STP - NWY', 'F BOT - SWE', 'A WAR - GAL', 'F SEV S A RUM', 'A RUM S A WAR - GAL')
+I0315 16:24:58 [annotator:128] Calling after_new_phase for phase=F1902R (was F1902M)
+I0315 16:24:58 [annotator:164] Calling commit for phase=F1902R
+I0315 16:24:58 [env:310] Starting order prediction for turn FALL 1902 RETREATS
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:58 [env:334] Finished order prediction for turn FALL 1902 RETREATS
+I0315 16:24:58 [env:340] Set orders F1902R AUSTRIA ('A GAL R UKR',)
+I0315 16:24:58 [annotator:128] Calling after_new_phase for phase=W1902A (was F1902R)
+I0315 16:24:58 [annotator:164] Calling commit for phase=W1902A
+I0315 16:24:58 [env:310] Starting order prediction for turn WINTER 1902 ADJUSTMENTS
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:58 [env:334] Finished order prediction for turn WINTER 1902 ADJUSTMENTS
+I0315 16:24:58 [env:340] Set orders W1902A ENGLAND ('F EDI B',)
+I0315 16:24:58 [annotator:128] Calling after_new_phase for phase=S1903M (was W1902A)
+I0315 16:24:58 [annotator:164] Calling commit for phase=S1903M
+I0315 16:24:58 [env:310] Starting order prediction for turn SPRING 1903 MOVEMENT
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:58 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn SPRING 1903 MOVEMENT
+I0315 16:24:59 [env:340] Set orders S1903M TURKEY ('F BLA - CON', 'F SMY - SYR', 'A BUL - SER', 'A CON - SMY')
+I0315 16:24:59 [env:340] Set orders S1903M AUSTRIA ('A UKR - MOS', 'A TRI - SER', 'F AEG S A TUN - SMY', 'A GRE S A TRI - SER', 'A BUD - RUM')
+I0315 16:24:59 [env:340] Set orders S1903M ENGLAND ('F EDI - NTH', 'F LON S F EDI - NTH', 'F NWG - NWY', 'F SKA - DEN', 'A SWE S F SKA - DEN')
+I0315 16:24:59 [env:340] Set orders S1903M FRANCE ('F ENG S A BEL', 'A BEL S A BUR - RUH', 'F MAO - IRI', 'A PIC S A BEL', 'A BUR - RUH', 'A GAS - BUR')
+I0315 16:24:59 [env:340] Set orders S1903M GERMANY ('F NTH - DEN', 'A HOL - BEL', 'A RUH S A HOL - BEL', 'F BAL - SWE', 'A MUN S A RUH')
+I0315 16:24:59 [env:340] Set orders S1903M ITALY ('A TUN - SMY VIA', 'F ION C A TUN - SMY', 'A VEN S A TRI', 'F EAS C A TUN - SMY')
+I0315 16:24:59 [env:340] Set orders S1903M RUSSIA ('A STP - MOS', 'F BOT - STP/SC', 'F SEV S A RUM', 'A GAL - BUD', 'A RUM S A GAL - BUD')
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=S1903R (was S1903M)
+I0315 16:24:59 [annotator:164] Calling commit for phase=S1903R
+I0315 16:24:59 [env:310] Starting order prediction for turn SPRING 1903 RETREATS
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn SPRING 1903 RETREATS
+I0315 16:24:59 [env:340] Set orders S1903R AUSTRIA ('A BUD R TRI',)
+I0315 16:24:59 [env:340] Set orders S1903R GERMANY ('F NTH R HEL',)
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=F1903M (was S1903R)
+I0315 16:24:59 [annotator:164] Calling commit for phase=F1903M
+I0315 16:24:59 [env:310] Starting order prediction for turn FALL 1903 MOVEMENT
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn FALL 1903 MOVEMENT
+I0315 16:24:59 [env:340] Set orders F1903M TURKEY ('F BLA S A BUL', 'F SYR - SMY', 'A BUL H', 'A CON S A BUL')
+I0315 16:24:59 [env:340] Set orders F1903M AUSTRIA ('A UKR - MOS', 'A TRI - BUD', 'F AEG S A GRE - BUL', 'A GRE - BUL', 'A SER S A TRI - BUD')
+I0315 16:24:59 [env:340] Set orders F1903M ENGLAND ('F LON - ENG', 'F NTH S F LON - ENG', 'F NWY - SWE', 'F SKA - DEN', 'A SWE S F SKA - DEN')
+I0315 16:24:59 [env:340] Set orders F1903M FRANCE ('F ENG S A BEL', 'F IRI - LVP', 'A BEL S A BUR - RUH', 'A PIC S A BEL', 'A BUR - RUH', 'A GAS - BUR')
+I0315 16:24:59 [env:340] Set orders F1903M GERMANY ('F HEL - DEN', 'A HOL - BEL', 'A RUH S A HOL - BEL', 'F BAL S F HEL - DEN', 'A MUN S A RUH')
+I0315 16:24:59 [env:340] Set orders F1903M ITALY ('F ION H', 'A VEN S A TRI', 'F EAS S A SMY', 'A SMY S F AEG - CON')
+I0315 16:24:59 [env:340] Set orders F1903M RUSSIA ('A STP - MOS', 'F BOT - STP/SC', 'F SEV S A RUM', 'A RUM S A BUD - SER', 'A BUD - SER')
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=F1903R (was F1903M)
+I0315 16:24:59 [annotator:164] Calling commit for phase=F1903R
+I0315 16:24:59 [env:310] Starting order prediction for turn FALL 1903 RETREATS
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn FALL 1903 RETREATS
+I0315 16:24:59 [env:340] Set orders F1903R AUSTRIA ('A SER R TRI',)
+I0315 16:24:59 [env:340] Set orders F1903R FRANCE ('F ENG R MAO',)
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=W1903A (was F1903R)
+I0315 16:24:59 [annotator:164] Calling commit for phase=W1903A
+I0315 16:24:59 [env:310] Starting order prediction for turn WINTER 1903 ADJUSTMENTS
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn WINTER 1903 ADJUSTMENTS
+I0315 16:24:59 [env:340] Set orders W1903A TURKEY ('F SYR D',)
+I0315 16:24:59 [env:340] Set orders W1903A AUSTRIA ('A UKR D',)
+I0315 16:24:59 [env:340] Set orders W1903A ENGLAND ('F SKA D',)
+I0315 16:24:59 [env:340] Set orders W1903A FRANCE ('F BRE B',)
+I0315 16:24:59 [env:340] Set orders W1903A ITALY ('A NAP B',)
+I0315 16:24:59 [env:340] Set orders W1903A RUSSIA ('A MOS B',)
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=S1904M (was W1903A)
+I0315 16:24:59 [annotator:164] Calling commit for phase=S1904M
+I0315 16:24:59 [env:310] Starting order prediction for turn SPRING 1904 MOVEMENT
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn SPRING 1904 MOVEMENT
+I0315 16:24:59 [env:340] Set orders S1904M TURKEY ('F BLA S A BUL', 'A BUL H', 'A CON S A BUL')
+I0315 16:24:59 [env:340] Set orders S1904M AUSTRIA ('A TRI S A BUD - SER', 'F AEG S A GRE - BUL', 'A GRE - BUL', 'A BUD - SER')
+I0315 16:24:59 [env:340] Set orders S1904M ENGLAND ('F NTH S F ENG', 'F ENG - WAL', 'F NWY - SWE', 'A SWE - FIN')
+I0315 16:24:59 [env:340] Set orders S1904M FRANCE ('F LVP - WAL', 'A BEL S A BUR', 'F BRE - ENG', 'F MAO S F BRE - ENG', 'A PIC S A BEL', 'A BUR S A BEL', 'A GAS S A BUR')
+I0315 16:24:59 [env:340] Set orders S1904M GERMANY ('F HEL - DEN', 'A HOL - BEL', 'A RUH S A HOL - BEL', 'F BAL S F HEL - DEN', 'A MUN S A RUH')
+I0315 16:24:59 [env:340] Set orders S1904M ITALY ('F ION C A NAP - SYR', 'A NAP - SYR VIA', 'A VEN S A TRI', 'F EAS C A NAP - SYR', 'A SMY - ANK')
+I0315 16:24:59 [env:340] Set orders S1904M RUSSIA ('A STP - FIN', 'F BOT S A STP - FIN', 'A MOS - STP', 'F SEV S A RUM', 'A RUM S A SER', 'A SER S A RUM')
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=S1904R (was S1904M)
+I0315 16:24:59 [annotator:164] Calling commit for phase=S1904R
+I0315 16:24:59 [env:310] Starting order prediction for turn SPRING 1904 RETREATS
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn SPRING 1904 RETREATS
+I0315 16:24:59 [env:340] Set orders S1904R ENGLAND ('F ENG R LON',)
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=F1904M (was S1904R)
+I0315 16:24:59 [annotator:164] Calling commit for phase=F1904M
+I0315 16:24:59 [env:310] Starting order prediction for turn FALL 1904 MOVEMENT
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn FALL 1904 MOVEMENT
+I0315 16:24:59 [env:340] Set orders F1904M TURKEY ('F BLA S A BUL', 'A BUL H', 'A CON S A BUL')
+I0315 16:24:59 [env:340] Set orders F1904M AUSTRIA ('A TRI S A BUD - SER', 'F AEG - CON', 'A GRE S A BUD - SER', 'A BUD - SER')
+I0315 16:24:59 [env:340] Set orders F1904M ENGLAND ('F LON - ENG', 'F NTH S F LON - ENG', 'F NWY S A SWE', 'A SWE S F NWY')
+I0315 16:24:59 [env:340] Set orders F1904M FRANCE ('F LVP - CLY', 'F ENG - WAL', 'A BEL S A BUR', 'F MAO - ENG', 'A PIC S A BEL', 'A BUR S A BEL', 'A GAS S A BUR')
+I0315 16:24:59 [env:340] Set orders F1904M GERMANY ('F DEN S F BAL - SWE', 'A HOL - BEL', 'A RUH S A HOL - BEL', 'F BAL - SWE', 'A MUN S A RUH')
+I0315 16:24:59 [env:340] Set orders F1904M ITALY ('F ION H', 'A VEN S A TRI', 'F EAS S A SYR - SMY', 'A ANK S A SYR - SMY', 'A SYR - SMY')
+I0315 16:24:59 [env:340] Set orders F1904M RUSSIA ('A FIN S A STP - NWY', 'A STP - NWY', 'F BOT - SWE', 'F SEV S A RUM', 'A RUM S A SER', 'A SER S A RUM')
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=F1904R (was F1904M)
+I0315 16:24:59 [annotator:164] Calling commit for phase=F1904R
+I0315 16:24:59 [env:310] Starting order prediction for turn FALL 1904 RETREATS
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn FALL 1904 RETREATS
+I0315 16:24:59 [env:340] Set orders F1904R ENGLAND ('F NWY R NWG', 'A SWE D')
+I0315 16:24:59 [env:340] Set orders F1904R RUSSIA ('A SER D',)
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=W1904A (was F1904R)
+I0315 16:24:59 [annotator:164] Calling commit for phase=W1904A
+I0315 16:24:59 [env:310] Starting order prediction for turn WINTER 1904 ADJUSTMENTS
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn WINTER 1904 ADJUSTMENTS
+I0315 16:24:59 [env:340] Set orders W1904A TURKEY ('F BLA D',)
+I0315 16:24:59 [env:340] Set orders W1904A AUSTRIA ('A BUD B',)
+I0315 16:24:59 [env:340] Set orders W1904A ENGLAND ('F NWG D',)
+I0315 16:24:59 [env:340] Set orders W1904A GERMANY ('F KIE B',)
+I0315 16:24:59 [env:340] Set orders W1904A ITALY ('A NAP B',)
+I0315 16:24:59 [env:340] Set orders W1904A RUSSIA ('A WAR B',)
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=S1905M (was W1904A)
+I0315 16:24:59 [annotator:164] Calling commit for phase=S1905M
+I0315 16:24:59 [env:310] Starting order prediction for turn SPRING 1905 MOVEMENT
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn SPRING 1905 MOVEMENT
+I0315 16:24:59 [env:340] Set orders S1905M TURKEY ('A BUL S A CON', 'A CON S A BUL')
+I0315 16:24:59 [env:340] Set orders S1905M AUSTRIA ('A TRI S A VEN', 'F AEG - CON', 'A GRE S A SER - BUL', 'A BUD - RUM', 'A SER - BUL')
+I0315 16:24:59 [env:340] Set orders S1905M ENGLAND ('F NTH - EDI', 'F ENG - LON')
+I0315 16:24:59 [env:340] Set orders S1905M FRANCE ('F WAL S F MAO - ENG', 'F CLY - EDI', 'A BEL S A BUR', 'F MAO - ENG', 'A PIC S A BEL', 'A BUR S A BEL', 'A GAS S A BUR')
+I0315 16:24:59 [env:340] Set orders S1905M GERMANY ('F DEN S F SWE', 'A HOL - BEL', 'A RUH S A HOL - BEL', 'F KIE - BAL', 'F SWE S F KIE - BAL', 'A MUN S A RUH')
+I0315 16:24:59 [env:340] Set orders S1905M ITALY ('F ION C A NAP - SYR', 'A NAP - SYR VIA', 'A VEN S A TRI', 'F EAS C A NAP - SYR', 'A ANK - CON', 'A SMY S A ANK - CON')
+I0315 16:24:59 [env:340] Set orders S1905M RUSSIA ('A NWY S A FIN - SWE', 'A FIN - SWE', 'F BOT S A FIN - SWE', 'A WAR - GAL', 'F SEV S A RUM', 'A RUM S A WAR - GAL')
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=S1905R (was S1905M)
+I0315 16:24:59 [annotator:164] Calling commit for phase=S1905R
+I0315 16:24:59 [env:310] Starting order prediction for turn SPRING 1905 RETREATS
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn SPRING 1905 RETREATS
+I0315 16:24:59 [env:340] Set orders S1905R TURKEY ('A BUL D', 'A CON D')
+I0315 16:24:59 [env:340] Set orders S1905R GERMANY ('F SWE R SKA',)
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=F1905M (was S1905R)
+I0315 16:24:59 [annotator:164] Calling commit for phase=F1905M
+I0315 16:24:59 [env:310] Starting order prediction for turn FALL 1905 MOVEMENT
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn FALL 1905 MOVEMENT
+I0315 16:24:59 [env:340] Set orders F1905M AUSTRIA ('A TRI - VIE', 'F AEG - CON', 'A GRE S A BUL', 'A BUD - RUM', 'A BUL S F AEG - CON')
+I0315 16:24:59 [env:340] Set orders F1905M ENGLAND ('F LON H', 'F NTH - EDI')
+I0315 16:24:59 [env:340] Set orders F1905M FRANCE ('F WAL - LON', 'F CLY - EDI', 'F ENG S F WAL - LON', 'A BEL S A BUR', 'A PIC S A BEL', 'A BUR S A BEL', 'A GAS S A BUR')
+I0315 16:24:59 [env:340] Set orders F1905M GERMANY ('F DEN S F BAL - SWE', 'A HOL - BEL', 'F SKA S F BAL - SWE', 'A RUH S A HOL - BEL', 'F BAL - SWE', 'A MUN S A RUH')
+I0315 16:24:59 [env:340] Set orders F1905M ITALY ('F ION S F EAS - AEG', 'A VEN S A TRI', 'F EAS - AEG', 'A SMY S A CON', 'A SYR - ARM', 'A CON S A SMY')
+I0315 16:24:59 [env:340] Set orders F1905M RUSSIA ('A NWY S A SWE', 'A SWE S A NWY', 'F BOT S A SWE', 'F SEV S A RUM', 'A GAL - BUD', 'A RUM S A GAL - BUD')
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=F1905R (was F1905M)
+I0315 16:24:59 [annotator:164] Calling commit for phase=F1905R
+I0315 16:24:59 [env:310] Starting order prediction for turn FALL 1905 RETREATS
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['TURKEY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['AUSTRIA']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ENGLAND']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['FRANCE']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['GERMANY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['ITALY']
+I0315 16:24:59 [env:726] GETTING AGENT ORDERS FOR: ['RUSSIA']
+I0315 16:24:59 [env:334] Finished order prediction for turn FALL 1905 RETREATS
+I0315 16:24:59 [env:340] Set orders F1905R AUSTRIA ('F AEG D', 'A BUD R TRI')
+I0315 16:24:59 [env:340] Set orders F1905R ENGLAND ('F LON R YOR',)
+I0315 16:24:59 [annotator:128] Calling after_new_phase for phase=W1905A (was F1905R)
+I0315 16:24:59 [annotator:164] Calling commit for phase=W1905A
+I0315 16:24:59 [env:403] Early stopping as agent TURKEY is dead
+I0315 16:24:59 [env:440] Executed 22 / None turns.
+I0315 16:24:59 [annotator:164] Calling commit for phase=W1905A
+I0315 16:24:59 [env:456] Saving scores and variance reduction offsets to output.info
+I0315 16:24:59 [env:474] Saving game to output.json
+I0315 16:24:59 [compare_agents:109] Scores: {'AUSTRIA': 5, 'ENGLAND': 1, 'FRANCE': 8, 'GERMANY': 5, 'ITALY': 7, 'RUSSIA': 8, 'TURKEY': 0} ; Winner: NONE ; agent_one_power= TURKEY
+W0315 16:24:59 [run:59] Result: six
+I0315 16:24:59 [util:386] Saving result to /home/ubuntu/diplomacy_experiments/results/diplomacy/adhoc/2026-03-15T162458.081006/c01_ag_cmp/cmp/Iag@agents_base_strategy_model@Iag@agents_base_strategy_model@pow@TURKEY_c473c059/result.torch

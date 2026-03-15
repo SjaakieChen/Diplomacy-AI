@@ -1,0 +1,15 @@
+# Cloned repository (has its own git history)
+diplomacy_cicero/
+
+# Conda environment
+miniconda3/
+
+# Model files
+*.pt
+*.ckpt
+*.gpg
+models/
+models_encrypted/
+
+# Experiment outputs
+diplomacy_experiments/
