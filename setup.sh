@@ -122,6 +122,15 @@ pip install -e . -vv
 # 12. Build selfplay rela module
 ##############################################################################
 echo ">>> Building selfplay rela module..."
+
+# Fix: PyTorch's cmake adds -std=c++14 which overrides the target's CXX_STANDARD=17.
+# We explicitly add -std=c++17 as a compile option to override this.
+SELFPLAY_CMAKE="$CICERO_DIR/fairdiplomacy/selfplay/cc/CMakeLists.txt"
+if ! grep -q "target_compile_options(rela PRIVATE -std=c++17)" "$SELFPLAY_CMAKE"; then
+    sed -i 's/set_target_properties(rela PROPERTIES CXX_STANDARD 17)/set_target_properties(rela PROPERTIES CXX_STANDARD 17)\ntarget_compile_options(rela PRIVATE -std=c++17)/' "$SELFPLAY_CMAKE"
+    sed -i 's/set_target_properties(prioritized_replay_test PROPERTIES CXX_STANDARD 17)/set_target_properties(prioritized_replay_test PROPERTIES CXX_STANDARD 17)\ntarget_compile_options(prioritized_replay_test PRIVATE -std=c++17)/' "$SELFPLAY_CMAKE"
+fi
+
 POSTMAN_DIR="$CICERO_DIR/thirdparty/github/fairinternal/postman"
 mkdir -p "$CICERO_DIR/build/selfplay"
 cd "$CICERO_DIR/build/selfplay"

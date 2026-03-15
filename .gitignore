@@ -1,0 +1,15 @@
+# Exclude large generated/downloaded files from workspace tracking
+diplomacy_cicero/models/
+diplomacy_cicero/models_encrypted/
+diplomacy_cicero/build/
+diplomacy_cicero/dipcc/build/
+diplomacy_cicero/*.json
+diplomacy_cicero/*.info
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Experiment outputs
+diplomacy_experiments/
