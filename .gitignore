@@ -1,0 +1,9 @@
+models/
+models_encrypted/
+build/
+dipcc/build/
+*.json
+*.info
+__pycache__/
+*.egg-info/
+*.so
